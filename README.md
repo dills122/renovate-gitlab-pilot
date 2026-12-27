@@ -1,6 +1,8 @@
-# Ticket-first Renovate pilot for work
+# Ticket-first Renovate pilot for GitLab
 
-Copy **the contents of this directory**, including the dotfiles, into a private work GitLab project such as `platform/renovate-automation`. This is the portable starter. The Research Depot experiments, local Docker Compose stack, and personal Jira site stay in the research repo. Nothing in this kit needs the Mac lab.
+This starter finds dependency updates in a pnpm workspace and links each proposed change to a Jira story before Renovate opens a GitLab merge request.
+
+Copy the repository contents, including dotfiles, into a private GitLab project such as `platform/renovate-automation`. Begin with read-only discovery in a sandbox.
 
 Start with the [workplace handoff and owner requests](docs/handoff.md). For expansion beyond the initial workspace, see the [enterprise feature experiments](docs/feature-roadmap.md) and [polyrepo workflows and APM shared-skills rollout plan](docs/polyrepo-workflows.md). The latter includes four proposed local experiments covering JVM baselines, CI templates, canary/retry behavior, and Agent Package Manager skills releases.
 
